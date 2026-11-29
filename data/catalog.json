@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17T20:53:17.959687+00:00",
+ "generated": "2026-11-29T07:23:13.264957+00:00",
  "catalog": {
   "url": "https://directus.sonmar.com.ua/assets/e0700597-b563-4b04-8cd1-6e2b5ed1533a",
   "download": "https://directus.sonmar.com.ua/assets/e0700597-b563-4b04-8cd1-6e2b5ed1533a?download",
@@ -157,7 +157,7 @@
     "ro": "Funcționare în paralel până la 2 pompe · Wi-Fi",
     "ru": "Параллельная работа до 2 насосов · Wi-Fi"
    },
-   "docs": 2
+   "docs": 3
   },
   {
    "code": "BBZ",
@@ -403,6 +403,24 @@
    "versions": []
   },
   {
+   "url": "https://directus.sonmar.com.ua/assets/fc5a810f-01e0-48b5-8c5b-552007a02de3",
+   "download": "https://directus.sonmar.com.ua/assets/fc5a810f-01e0-48b5-8c5b-552007a02de3?download",
+   "size": 386702,
+   "format": "PDF",
+   "id": "d5d632c9-14c8-4cfe-bb79-d2d0c8e25ccd",
+   "title": "PRZ",
+   "type": "Інструкція з монтажу",
+   "version": null,
+   "date": "2026-03-01",
+   "lang": [
+    "ua"
+   ],
+   "families": [
+    "PRZ"
+   ],
+   "versions": []
+  },
+  {
    "url": "https://directus.sonmar.com.ua/assets/a314272f-0d5b-486d-ba0a-645a56676d4a",
    "download": "https://directus.sonmar.com.ua/assets/a314272f-0d5b-486d-ba0a-645a56676d4a?download",
    "size": 1278621,
@@ -470,7 +488,7 @@
    ]
   },
   {
-   "url": "https://youtu.be/rvIrdrqGUys",
+   "url": "https://youtu.be/z-Py2oid310?si=sie8fsDERS9aANSi",
    "download": null,
    "size": 0,
    "format": "VIDEO",
