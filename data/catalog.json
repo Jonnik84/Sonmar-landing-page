@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:23:13.264957+00:00",
+ "generated": "2026-12-17T12:58:50.005650+00:00",
  "catalog": {
   "url": "https://directus.sonmar.com.ua/assets/e0700597-b563-4b04-8cd1-6e2b5ed1533a",
   "download": "https://directus.sonmar.com.ua/assets/e0700597-b563-4b04-8cd1-6e2b5ed1533a?download",
@@ -120,6 +120,8 @@
    "brand": "SONMAR-PRODN",
    "image": "images/products/prz.webp",
    "models": [
+    "PR 2-32",
+    "PR 3-50",
     "PRZ 2-32",
     "PRZ 3-40"
    ],
@@ -284,7 +286,7 @@
     "ro": "Presiune constantă · funcționare în paralel · Wi-Fi",
     "ru": "Постоянное давление · параллельная работа · Wi-Fi"
    },
-   "docs": 5
+   "docs": 7
   }
  ],
  "documents": [
@@ -439,15 +441,15 @@
    "versions": []
   },
   {
-   "url": "https://directus.sonmar.com.ua/assets/8362ae6f-c458-4203-a6c2-95cba197447a",
-   "download": "https://directus.sonmar.com.ua/assets/8362ae6f-c458-4203-a6c2-95cba197447a?download",
-   "size": 1240650,
+   "url": "https://directus.sonmar.com.ua/assets/6ac37690-ccc0-4c52-b12f-e37160b163a9",
+   "download": "https://directus.sonmar.com.ua/assets/6ac37690-ccc0-4c52-b12f-e37160b163a9?download",
+   "size": 1316375,
    "format": "PDF",
-   "id": "f3c67e9b-35fd-4a87-b82d-ac7b457249d5",
+   "id": "595ee5ed-c1aa-4c44-87e3-fc1cac98f902",
    "title": "VFS",
    "type": "Інструкція з настройки",
-   "version": "1.2.16",
-   "date": "2026-11-13",
+   "version": "1.2.19",
+   "date": "2026-12-16",
    "lang": [
     "ua"
    ],
@@ -455,6 +457,36 @@
     "VFS"
    ],
    "versions": [
+    {
+     "version": "1.2.18",
+     "date": "2026-12-10",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/e65d738c-ea6c-4edd-ab70-3d7017d3ad1c",
+     "download": "https://directus.sonmar.com.ua/assets/e65d738c-ea6c-4edd-ab70-3d7017d3ad1c?download",
+     "size": 1274518
+    },
+    {
+     "version": "1.2.17",
+     "date": "2026-12-02",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/c9703c17-a67c-4fb7-b316-e01585cb2f12",
+     "download": "https://directus.sonmar.com.ua/assets/c9703c17-a67c-4fb7-b316-e01585cb2f12?download",
+     "size": 1254330
+    },
+    {
+     "version": "1.2.16",
+     "date": "2026-11-13",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/8362ae6f-c458-4203-a6c2-95cba197447a",
+     "download": "https://directus.sonmar.com.ua/assets/8362ae6f-c458-4203-a6c2-95cba197447a?download",
+     "size": 1240650
+    },
     {
      "version": "1.2.15",
      "date": "2026-10-22",
@@ -464,6 +496,36 @@
      "url": "https://directus.sonmar.com.ua/assets/ebd3cb67-9add-4245-8f3c-eae44024025d",
      "download": "https://directus.sonmar.com.ua/assets/ebd3cb67-9add-4245-8f3c-eae44024025d?download",
      "size": 1241317
+    },
+    {
+     "version": "1.2.13",
+     "date": "2026-10-12",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/f1d6276c-9216-48fc-8c53-39ae4692faf9",
+     "download": "https://directus.sonmar.com.ua/assets/f1d6276c-9216-48fc-8c53-39ae4692faf9?download",
+     "size": 1229536
+    },
+    {
+     "version": "1.2.14",
+     "date": "2026-10-12",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/1e9458e6-a2ed-46f6-926b-d8915883b4d9",
+     "download": "https://directus.sonmar.com.ua/assets/1e9458e6-a2ed-46f6-926b-d8915883b4d9?download",
+     "size": 1234669
+    },
+    {
+     "version": "1.2.11",
+     "date": "2026-10-11",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/a54cf9d5-246c-430f-b712-bb1e71e2ac7d",
+     "download": "https://directus.sonmar.com.ua/assets/a54cf9d5-246c-430f-b712-bb1e71e2ac7d?download",
+     "size": 1226040
     },
     {
      "version": "1.2.10",
@@ -563,15 +625,15 @@
    "versions": []
   },
   {
-   "url": "https://directus.sonmar.com.ua/assets/02924846-03b5-4254-83c0-3243f18f1407",
-   "download": "https://directus.sonmar.com.ua/assets/02924846-03b5-4254-83c0-3243f18f1407?download",
-   "size": 1087619,
+   "url": "https://directus.sonmar.com.ua/assets/052c2f67-cae9-4059-adc1-b06af25d1afd",
+   "download": "https://directus.sonmar.com.ua/assets/052c2f67-cae9-4059-adc1-b06af25d1afd?download",
+   "size": 1098826,
    "format": "PDF",
-   "id": "bdb7ea98-944a-4cee-92a0-e0dee7c43125",
+   "id": "6a9c576a-4585-4ea6-82c8-c2565197a0e2",
    "title": "VFS",
    "type": "Інструкція «Швидкий старт»",
-   "version": "1.2.16",
-   "date": "2026-11-13",
+   "version": "1.2.19",
+   "date": "2026-12-16",
    "lang": [
     "ua"
    ],
@@ -579,6 +641,36 @@
     "VFS"
    ],
    "versions": [
+    {
+     "version": "1.2.18",
+     "date": "2026-12-10",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/93cdd5cc-4632-4889-a0ba-9a4c11ad8a24",
+     "download": "https://directus.sonmar.com.ua/assets/93cdd5cc-4632-4889-a0ba-9a4c11ad8a24?download",
+     "size": 1090514
+    },
+    {
+     "version": "1.2.17",
+     "date": "2026-12-02",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/d1ec6f86-e627-4645-be0d-221e7d6747f1",
+     "download": "https://directus.sonmar.com.ua/assets/d1ec6f86-e627-4645-be0d-221e7d6747f1?download",
+     "size": 1088514
+    },
+    {
+     "version": "1.2.16",
+     "date": "2026-11-13",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/02924846-03b5-4254-83c0-3243f18f1407",
+     "download": "https://directus.sonmar.com.ua/assets/02924846-03b5-4254-83c0-3243f18f1407?download",
+     "size": 1087619
+    },
     {
      "version": "1.2.15",
      "date": "2026-10-22",
@@ -598,6 +690,123 @@
      "url": "https://directus.sonmar.com.ua/assets/86758fc2-79c3-4fea-8486-89185b72d467",
      "download": "https://directus.sonmar.com.ua/assets/86758fc2-79c3-4fea-8486-89185b72d467?download",
      "size": 1082948
+    }
+   ]
+  },
+  {
+   "url": "https://directus.sonmar.com.ua/assets/2650f9c5-ea50-4416-b806-7a49e79f1af1",
+   "download": "https://directus.sonmar.com.ua/assets/2650f9c5-ea50-4416-b806-7a49e79f1af1?download",
+   "size": 1278642,
+   "format": "PDF",
+   "id": "c8a01894-9e91-4989-a84a-05a5f97e6c9b",
+   "title": "VFS",
+   "type": "Інструкція з підключення",
+   "version": "1.2.10",
+   "date": "2026-10-05",
+   "lang": [
+    "ua"
+   ],
+   "families": [
+    "VFS"
+   ],
+   "versions": []
+  },
+  {
+   "url": "https://directus.sonmar.com.ua/assets/697d5c43-74d6-4efb-9b56-388f41e675db",
+   "download": "https://directus.sonmar.com.ua/assets/697d5c43-74d6-4efb-9b56-388f41e675db?download",
+   "size": 396364,
+   "format": "PDF",
+   "id": "24ab1132-c483-44cc-82c3-c50a7336725a",
+   "title": "VFS",
+   "type": "Що нового",
+   "version": "1.2.19",
+   "date": "2026-12-16",
+   "lang": [
+    "ua"
+   ],
+   "families": [
+    "VFS"
+   ],
+   "versions": [
+    {
+     "version": "1.2.18",
+     "date": "2026-12-10",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/7d71970e-9a57-4c55-8a88-aaf327308c14",
+     "download": "https://directus.sonmar.com.ua/assets/7d71970e-9a57-4c55-8a88-aaf327308c14?download",
+     "size": 362909
+    },
+    {
+     "version": "1.2.17",
+     "date": "2026-12-02",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/54003bb1-e2d0-40d1-9d21-3a544380742a",
+     "download": "https://directus.sonmar.com.ua/assets/54003bb1-e2d0-40d1-9d21-3a544380742a?download",
+     "size": 336720
+    },
+    {
+     "version": "1.2.16",
+     "date": "2026-11-13",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/cfe0ca36-18dd-429a-a99f-1efc03691c9c",
+     "download": "https://directus.sonmar.com.ua/assets/cfe0ca36-18dd-429a-a99f-1efc03691c9c?download",
+     "size": 303211
+    },
+    {
+     "version": "1.2.15",
+     "date": "2026-10-22",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/7cf2e31c-aaef-4806-9a98-4e04cd73f645",
+     "download": "https://directus.sonmar.com.ua/assets/7cf2e31c-aaef-4806-9a98-4e04cd73f645?download",
+     "size": 279649
+    },
+    {
+     "version": "1.2.14",
+     "date": "2026-10-12",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/a351e534-e28b-4488-9acb-e403cf7c860c",
+     "download": "https://directus.sonmar.com.ua/assets/a351e534-e28b-4488-9acb-e403cf7c860c?download",
+     "size": 278685
+    },
+    {
+     "version": "1.2.13",
+     "date": "2026-10-12",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/e9865c03-e0b0-4b3e-a630-6c725bb1c156",
+     "download": "https://directus.sonmar.com.ua/assets/e9865c03-e0b0-4b3e-a630-6c725bb1c156?download",
+     "size": 266152
+    },
+    {
+     "version": "1.2.11",
+     "date": "2026-10-11",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/e524edcd-2e76-4897-95c0-b2a37b90265f",
+     "download": "https://directus.sonmar.com.ua/assets/e524edcd-2e76-4897-95c0-b2a37b90265f?download",
+     "size": 259183
+    },
+    {
+     "version": "1.2.10",
+     "date": "2026-10-05",
+     "lang": [
+      "ua"
+     ],
+     "url": "https://directus.sonmar.com.ua/assets/5485a88a-759b-485b-955f-c8e24f7e09e3",
+     "download": "https://directus.sonmar.com.ua/assets/5485a88a-759b-485b-955f-c8e24f7e09e3?download",
+     "size": 229186
     }
    ]
   }
