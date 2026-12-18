@@ -14,7 +14,8 @@
   * найновіша опублікована версія документа — основна, попередні — у списку «Інші версії»;
   * документ потрапляє на сайт, тільки якщо його файл у Directus відкритий для всіх
     (/assets/<id> віддається без токена) — закриті файли ніколи не з'являться на сайті;
-  * типи з EXCLUDE_TYPES не публікуються.
+  * публікуються лише типи з PUBLISH_TYPES (зараз — тільки прайс-каталог);
+    інструкції — на окремому сайті документації /docs/.
 Для каталогів (тип «Каталог») генерується обкладинка images/catalog/<file-id>.webp (потрібен pdftoppm).
 """
 import json, os, subprocess, sys, tempfile, urllib.error, urllib.request
@@ -31,6 +32,9 @@ BASE = os.environ.get('DIRECTUS_URL', 'https://directus.sonmar.com.ua').rstrip('
 TOKEN = os.environ.get('DIRECTUS_TOKEN', '')
 
 EXCLUDE_TYPES = {'Проблеми та рішення'}
+# На головній публікується лише прайс-каталог. Інструкції та інша документація
+# живуть на окремому сайті документації sonmar.com.ua/docs/ і тут не публікуються.
+PUBLISH_TYPES = {'Каталог'}
 CATALOG_TYPE = 'Каталог'
 # Порядок типів документів на сайті
 TYPE_ORDER = ['Каталог', 'Листівка/буклет', 'Технічні дані', 'Інструкція з монтажу', 'Інструкція з настройки',
@@ -132,7 +136,7 @@ def build(raw, check_public=is_public):
     by_res = {}
     for v in raw['variants']:
         r = v.get('resource_id') or {}
-        if r.get('type') in EXCLUDE_TYPES:
+        if r.get('type') in EXCLUDE_TYPES or r.get('type') not in PUBLISH_TYPES:
             continue
         pd = v.get('published_date')
         if pd and pd > now:
@@ -201,7 +205,6 @@ def build(raw, check_public=is_public):
         families.append({
             'code': code, 'brand': f['_brand'], 'image': meta['image'], 'models': f['_models'],
             'title': meta['title'], 'specs': meta['specs'], 'feature': meta['feature'],
-            'docs': sum(1 for d in docs if code in d['families']),
         })
 
     return {'generated': now, 'catalog': catalog, 'families': families, 'documents': docs}

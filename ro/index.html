@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../styles.css?v=202611110958" rel="stylesheet"/>
+<link href="../styles.css?v=202612182239" rel="stylesheet"/>
 </head>
 <body>
 <div aria-hidden="true" class="progress"><span></span></div>
@@ -42,7 +42,6 @@
 <a href="#brand">Catalog</a>
 <a href="#systems">Soluții</a>
 <a href="#partners">Colaborare</a>
-<a href="#downloads">Documente</a>
 <a href="#contacts">Contacte</a>
 <a class="nav__cta" href="#contacts">Contactați-ne
           <svg aria-hidden="true" height="16" viewbox="0 0 24 24" width="16"><path d="M7 17 17 7M8 7h9v9"></path></svg>
@@ -208,9 +207,7 @@
 </article>
 <div aria-live="polite" class="families" id="families"></div>
 </div>
-<a class="brand__more reveal" href="#downloads">Toată documentația: instrucțiuni de montaj și configurare
-          <svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a>
+<template data-t-kb="KB" data-t-mb="MB" data-t-models="Modele" data-t-version="versiunea" id="dlText"></template>
 </div>
 </section>
 <!-- ===== Systems ===== -->
@@ -384,23 +381,6 @@
 </div>
 </div>
 </section>
-<!-- ===== Downloads (дані: data/catalog.json з Directus) ===== -->
-<section class="section downloads" id="downloads">
-<div class="container">
-<div class="section__head">
-<h2 class="h2 reveal">Documentație</h2>
-<p class="section__sub reveal" style="--d:.1s">Cataloage, instrucțiuni de montaj și configurare — doar versiunile actuale. Actualizate automat. Documente în limba ucraineană.</p>
-</div>
-<div class="dl-filters reveal">
-<div aria-label="Tip document" class="dl-chips" id="dlTypes" role="group"></div>
-<div aria-label="Serie" class="dl-chips dl-chips--sm" id="dlFamilies" role="group"></div>
-</div>
-<div aria-live="polite" class="dl-grid" id="dlGrid"></div>
-<p class="dl-empty" hidden="" id="dlEmpty">Nu există încă documente pentru acest filtru.</p>
-<div class="dl-more"><button class="btn btn--outline" hidden="" id="dlMore">Afișați toate</button></div>
-</div>
-<template data-t-all="Toate" data-t-all-series="Toate seriile" data-t-docs="Documente" data-t-download="Descarcă" data-t-kb="KB" data-t-mb="MB" data-t-models="Modele" data-t-more="Afișați toate" data-t-open="Deschide" data-t-other-versions="Alte versiuni" data-t-series="Serie" data-t-type-cad="CAD/BIM" data-t-type-catalog="Catalog" data-t-type-install="Instrucțiuni de montaj" data-t-type-leaflet="Broșură" data-t-type-parts="Schema pieselor de schimb" data-t-type-quick="Pornire rapidă" data-t-type-setup="Instrucțiuni de configurare" data-t-type-tech="Date tehnice" data-t-type-video="Video" data-t-version="versiunea" id="dlText"></template>
-</section>
 <!-- ===== Contacts ===== -->
 <section class="contacts" id="contacts">
 <svg aria-hidden="true" class="contacts__wave" preserveaspectratio="none" viewbox="0 0 1440 80">
@@ -453,6 +433,6 @@
 <button aria-label="Fotografia următoare" class="lightbox__nav lightbox__nav--next">›</button>
 </div>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
-<script defer="" src="../script.js?v=202611110958"></script>
+<script defer="" src="../script.js?v=202612182239"></script>
 </body>
 </html>
