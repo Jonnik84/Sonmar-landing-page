@@ -56,3 +56,10 @@ python3 -m http.server 8000
 `products`, `brands`, `resources`, `resource_variants`, `entity_resources`, `directus_files`) зберігається
 в Bitwarden Secrets Manager (EU) під назвою `DIRECTUS_READ_TOKEN`.
 У GitHub — лише секрет `BW_ACCESS_TOKEN` (токен machine account Bitwarden з доступом до цього секрету).
+
+## Сторінка 404
+
+`404.html` у корені — GitHub Pages віддає її для будь-якої неіснуючої адреси (крім `/docs/*`,
+там своя 404 від Cloudflare Worker). Усі шляхи в ній абсолютні; мова визначається за початком
+шляху (`/pl/`, `/ro/`, `/ru/`, інакше українська). При зміні `styles.css` оновлюйте `?v=` і в `404.html`.
+Файл `images/sonmar-iq-mark.png` не перейменовувати: на нього посилаються сторінки документації.
