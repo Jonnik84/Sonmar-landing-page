@@ -14,6 +14,8 @@
   * найновіша опублікована версія документа — основна, попередні — у списку «Інші версії»;
   * документ потрапляє на сайт, тільки якщо його файл у Directus відкритий для всіх
     (/assets/<id> віддається без токена) — закриті файли ніколи не з'являться на сайті;
+  * картинки серій беруться з Directus (product_family.image, інакше brands.logo) і копіюються
+    в images/products/<code>.webp; якщо в Directus картинки немає — локальна з catalog/families.py;
   * публікуються лише типи з PUBLISH_TYPES (зараз — тільки прайс-каталог);
     інструкції — на окремому сайті документації /docs/.
 Для каталогів (тип «Каталог») генерується обкладинка images/catalog/<file-id>.webp (потрібен pdftoppm).
@@ -49,6 +51,10 @@ QUERIES = {
                 'file.id,file.filesize,file.type,file.filename_download,'
                 'resource_id.id,resource_id.name,resource_id.type,resource_id.format',
     'links': '/items/entity_resources?limit=-1&fields=resource,brand.name,product_family,product_group,product',
+}
+# Картинки окремим запитом: якщо в токена ще немає прав на ці поля, основна синхронізація не падає.
+IMAGE_QUERIES = {
+    'images': '/items/product_family?limit=-1&fields=name,image,brand.logo',
 }
 
 
@@ -93,7 +99,33 @@ def make_cover(file_id):
         return None
 
 
-def build(raw, check_public=is_public):
+PRODUCT_IMG_SIZE = 560   # px по довшій стороні, як у картках серій
+
+
+def fetch_image(file_id, code):
+    """Копіює картинку з Directus у images/products/<code>.webp (стабільний шлях — на нього
+    посилається й сайт документації). Файл перезаписується лише якщо вміст змінився."""
+    from io import BytesIO
+    from PIL import Image
+    req = urllib.request.Request(f'{BASE}/assets/{file_id}', headers={'Authorization': f'Bearer {TOKEN}'} if TOKEN else {})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        im = Image.open(BytesIO(r.read()))
+    im = im.convert('RGBA')
+    bbox = im.getchannel('A').point(lambda a: 255 if a > 8 else 0).getbbox()
+    if bbox:
+        im = im.crop(bbox)
+    im.thumbnail((PRODUCT_IMG_SIZE, PRODUCT_IMG_SIZE), Image.LANCZOS)
+    buf = BytesIO()
+    im.save(buf, 'WEBP', quality=86, method=6)
+    path = ROOT / 'images' / 'products' / f'{code.lower()}.webp'
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not path.exists() or path.read_bytes() != buf.getvalue():
+        path.write_bytes(buf.getvalue())
+        print('  + image updated:', path.relative_to(ROOT))
+    return str(path.relative_to(ROOT))
+
+
+def build(raw, check_public=is_public, image_fetcher=fetch_image):
     now = datetime.now(timezone.utc).isoformat()
 
     # --- серії та моделі
@@ -202,8 +234,18 @@ def build(raw, check_public=is_public):
         if not f:
             continue
         meta = FAMILIES[code]
+        # Картинка: найнижчий заповнений рівень у Directus (для картки серії: серія → логотип бренду),
+        # інакше — локальна з catalog/families.py.
+        img = next((x for x in raw.get('images') or [] if x.get('name') == code), {})
+        img_id = img.get('image') or ((img.get('brand') or {}).get('logo'))
+        image = meta['image']
+        if img_id:
+            try:
+                image = image_fetcher(img_id, code)
+            except Exception as e:
+                print(f'  ! image {code} ({img_id}) failed, using local:', e)
         families.append({
-            'code': code, 'brand': f['_brand'], 'image': meta['image'], 'models': f['_models'],
+            'code': code, 'brand': f['_brand'], 'image': image, 'models': f['_models'],
             'title': meta['title'], 'specs': meta['specs'], 'feature': meta['feature'],
         })
 
@@ -217,6 +259,12 @@ def main():
         if not TOKEN:
             sys.exit('DIRECTUS_TOKEN не задано')
         raw = {k: get(q) for k, q in QUERIES.items()}
+        for k, q in IMAGE_QUERIES.items():
+            try:
+                raw[k] = get(q)
+            except urllib.error.HTTPError as e:
+                print(f'  ! {k}: HTTP {e.code} — немає прав на поля картинок, беру локальні')
+                raw[k] = []
     data = build(raw)
     OUT.parent.mkdir(exist_ok=True)
     new = json.dumps(data, ensure_ascii=False, indent=1)
